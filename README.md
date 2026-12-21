@@ -1,5 +1,7 @@
 # Agentic Text-to-SQL PostgreSQL System
 
+[**Open website**](https://rameshwor34.github.io/Fusemachines-Week-3-Gen-AI-agentic-text-to-sql-postgresql/)
+
 An end-to-end Text-to-SQL and agentic query execution system developed progressively across four interconnected tasks. The project evolves from structured natural-language query understanding and SQL generation into a modular execution pipeline with SQL validation, PostgreSQL integration, error handling, retry logic, evaluation, and a FastAPI interface.
 
 The project uses the same PostgreSQL database, schema, and seeded dataset throughout the four-task progression.
